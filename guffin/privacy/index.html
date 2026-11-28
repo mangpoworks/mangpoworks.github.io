@@ -10,19 +10,232 @@ body {
   font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, system-ui, sans-serif;
   margin: 0 auto; padding: 40px 20px 96px; max-width: 42rem; overflow-wrap: break-word;
 }
-h1 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 4px; }
+h1 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 24px; }
 h2 { font-size: 1.2rem; margin: 48px 0 10px; }
+h3 { font-size: 1rem; margin: 24px 0 8px; }
 p, li { margin: 8px 0; }
 ul { padding-left: 1.15rem; }
-.subtitle { margin: 0 0 16px; font-weight: 600; }
 hr { margin: 32px 0; }
+.tablewrap { overflow-x: auto; margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.93rem; }
+th, td { border: 1px solid; padding: 8px 10px; text-align: left; vertical-align: top; }
 footer { margin-top: 56px; font-size: 0.85rem; }
 </style>
 </head>
 <body>
 <h1>Guffin Privacy Policy</h1>
-<p>The privacy policy for the Guffin iOS app will be posted here before the app launches.</p>
-<p>Questions: <a href="mailto:mangpoworks@gmail.com">mangpoworks@gmail.com</a></p>
+<p><strong>Effective date: November 28, 2026</strong></p>
+<p>Guffin (“the app”) is an iPhone app by Mangpo Works (“we”) where a short review is the recommendation, not an average score. You swipe through tickets other people issued, collect the ones you want to keep, and issue your own. This policy explains what information the app and our server handle, why, how long we keep it, who else handles it, and what you can ask us to do. We are based in South Korea and follow Korea’s Personal Information Protection Act (“PIPA”). Guffin is available on the App Store in the United States only. Until launch, a beta is also available through Apple’s TestFlight to anyone with our public link. Section 13 adds notes for California.</p>
+<ul>
+<li><strong>Operator and privacy officer</strong>: Mangpo Works. Guffin is run by one person, the owner of Mangpo Works, who is also the privacy officer. We give our postal address on request.</li>
+<li><strong>Contact</strong>: <a href="mailto:mangpoworks@gmail.com">mangpoworks@gmail.com</a></li>
+<li><strong>Scope</strong>: the iOS app Guffin, the server it talks to, and these web pages</li>
+</ul>
+<p>You can open this policy any time in the app: tap <strong>You</strong>, then <strong>Settings</strong> at the top right, then <strong>Privacy Policy</strong>.</p>
+<hr>
+<ul>
+<li><a href="#glance">1. At a glance</a></li>
+<li><a href="#collect">2. Information we collect</a></li>
+<li><a href="#device">3. Information that stays on your iPhone</a></li>
+<li><a href="#purpose">4. Why we use it and our legal basis</a></li>
+<li><a href="#retention">5. How long we keep it and how we delete it</a></li>
+<li><a href="#third">6. Other users, service providers and transfers abroad</a></li>
+<li><a href="#refuse">7. What you can refuse</a></li>
+<li><a href="#ads">8. Ads and tracking</a></li>
+<li><a href="#security">9. Security</a></li>
+<li><a href="#rights">10. Your rights and deleting your account</a></li>
+<li><a href="#children">11. Children</a></li>
+<li><a href="#help">12. Where to get help</a></li>
+<li><a href="#regions">13. Notes for California</a></li>
+<li><a href="#changes">14. Changes to this policy</a></li>
+</ul>
+
+<h2 id="glance">1. At a glance</h2>
+<ul>
+<li><strong>Your tickets are public.</strong> Everyone who uses Guffin can see each ticket you issue: its review, clover rating, seat, viewed date, film, ticket code, when you issued it, and your @handle. It shows on the film’s page, in the Collection tab of anyone who collects it, and in other people’s Deck tab when it is one of the picks. Other users can’t see your Collection tab: the tickets you collected and your Watchlist.</li>
+<li><strong>We can feature your ticket on Guffin’s social media and in its marketing</strong>, word for word, with your handle shortened (for example, @fi•••), without asking or telling you. Ask us and we take the post down within 7 days (<a href="/guffin/terms/#license">Terms, section 5.2</a>).</li>
+<li><strong>Our server keeps a record of how you use Guffin until you delete your account</strong>: every swipe (pass or collect) and when you made it, what you collect, your Watchlist, each day you use the app, how you opened each day’s picks, every change to your notification switches, each notification we send you, and your iPhone’s time zone setting.</li>
+<li><strong>Guffin is in beta until it launches on the App Store, planned for December 17, 2026.</strong> Just before launch we reset it: we delete the beta’s swipes, collects, usage records, notification switch history and notification records, so your Collection tab starts with no collected tickets (a swipe your iPhone hadn’t sent yet is still recorded when it arrives), and every ticket’s hidden collect count goes back to zero, the tickets you issued included. Your account, your handle and the tickets you issued stay, and so do Watchlists, blocks and reports (section 5).</li>
+<li><strong>Usage statistics and crash reports go to Google automatically</strong> (Google Analytics for Firebase and Firebase Crashlytics), tied to your account ID. You can’t turn them off in the app.</li>
+<li><strong>Posters load straight from TMDB</strong>, the film database Guffin uses, so TMDB sees your IP address and device details. What you type in Search goes to TMDB through our server, and we don’t store it.</li>
+<li><strong>Deleting your account removes your data from our database at once, but some copies last longer</strong>: security logs up to 7 days, database backups up to 7 days, analytics data until Google completes our deletion request (exported copies up to 60 days), and reports you filed stay without anything that identifies you. See section 5.</li>
+<li>No ads, no advertising identifier (IDFA), no tracking across other companies’ apps and websites, and we never sell your information.</li>
+<li>When you sign in, we ask Apple for your email address but not your name. If you choose Hide My Email, we get only an Apple relay address. We use it only to confirm that a request about your account comes from you and to send you important notices about your account, never for marketing.</li>
+</ul>
+
+<h2 id="collect">2. Information we collect</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Type</th><th>What</th><th>When / how</th></tr></thead>
+<tbody>
+<tr><td><strong>Account</strong></td><td>A random account ID our server creates; the user identifier Apple gives Guffin for your Apple Account (each developer gets a different one); the date of the terms you agreed to and when you agreed; when you signed up; and your plan (everyone is on the free plan). Your email address, or Apple’s relay address if you chose Hide My Email (see the note below this table).</td><td>When you tap <strong>Sign in with Apple</strong>. The line under the button reads “By signing in, you agree to the Terms and Privacy Policy.” Signing in again later records no new agreement.</td></tr>
+<tr><td><strong>Time zone</strong></td><td>Your iPhone’s time zone setting, such as America/New_York. It tells us roughly where you are, so we treat it as approximate location. We never collect your precise location.</td><td>When you sign up, each time the app opens, and when it registers for notifications</td></tr>
+<tr><td><strong>Handle</strong></td><td>The @handle you choose: 4–15 letters, numbers, or underscores. It is printed as HOLDER on every ticket you issue.</td><td>Before your first ticket, or in <strong>Settings</strong>. You don’t need one to collect.</td></tr>
+<tr><td><strong>Tickets</strong></td><td>For each ticket: the film, your review (up to 140 characters), clover rating (1 to 4), seat (theater, home, festival, or on the go), the date you watched it, the ticket style, an 8-character ticket code (printed as a barcode), and when you issued and last edited it. We also keep the seat of your last ticket with your account. With each ticket, the app receives its holder’s account ID, which it needs to block a holder, and when the ticket was last edited; neither is shown on screen.</td><td>When you tap <strong>Issue ticket</strong> or <strong>Save</strong></td></tr>
+<tr><td><strong>Activity</strong></td><td>Swipes: the ticket, pass or collect, which day’s picks it came from, the time on your iPhone when you swiped, and when our server received it. Collects: the ticket, when, and whether from the Deck or a film’s page. Watchlist: the film, when, which part of the app you added it from, and the ticket it came from. Reports you file and holders you block, with the time.</td><td>When you swipe, collect, add to your Watchlist, report or block</td></tr>
+<tr><td><strong>Usage records</strong></td><td>Each day you use the app (a date in your time zone). For each day’s picks you open: when you first opened them, when they were released, whether you first came from the notification, whether you ever opened them from a notification, whether they were fallback picks or the previous day’s picks, and how many cards there were.</td><td>Automatically, by our server: a day on every request while you are signed in, and a deck record when the Deck loads a new day’s picks</td></tr>
+<tr><td><strong>Notifications</strong></td><td>A push token for each iPhone where you allow notifications (we keep the 5 most recently registered per account) and its Apple push environment (development or production); each change to your two notification switches; and for each notification we send you, its type, the picks or ticket it was about, when it was sent, whether Apple accepted it and, if not, the reason Apple gave.</td><td>When you allow notifications, when you switch them, and when we send one</td></tr>
+<tr><td><strong>Reports about tickets</strong></td><td>When someone reports a ticket: a copy of its review and its holder’s handle as they were at that moment, the ticket code, who reported it, and when. When we review it: our decision (dismiss or remove), a reason and a note.</td><td>When a ticket is reported, and when we review reports</td></tr>
+<tr><td><strong>Search</strong></td><td>What you type in Search goes through our server to TMDB. We don’t store it or write it to our logs; our server keeps TMDB’s answer in memory for 60 seconds so the same search isn’t sent twice. Recent stays on your iPhone (section 3).</td><td>When you search</td></tr>
+<tr><td><strong>Emails</strong></td><td>Your email address, your message and our replies</td><td>When you tap <strong>Contact us</strong> (it opens Mail with the subject “Guffin support”) or email us</td></tr>
+<tr><td><strong>Usage statistics</strong></td><td>14 kinds of events: signing up, opening a day’s picks, finishing them, collecting or passing a ticket, viewing a film, adding to your Watchlist, starting and issuing a ticket, sharing a ticket image, opening a notification, switching a notification, putting the swipe guide away, and answering the notification permission. Events carry IDs (ticket, film), values from fixed lists (for example, where in the app you came from), numbers (for example, clover rating, review length, loading time) and dates, never your handle, review or search text. Four user properties: the day you signed up, a US time zone group (ET, CT, MT, PT or other), how many tickets you have, and your plan. Your account ID is set as the Analytics user ID. Google also records standard events such as first open and session start, an app instance ID, device model, iOS and app version, language, and your IP address, from which Google estimates an approximate location.</td><td>Automatically, by Google Analytics for Firebase</td></tr>
+<tr><td><strong>Crash reports</strong></td><td>When and where in the code the app crashed, device model, iOS and app version, device state such as free memory, the Crashlytics installation ID and the Firebase installation ID, and the most recent usage events. Also the kind of failure (only its name) for some failures the app records without crashing. Each crash is also recorded in Google Analytics as an event with your account ID. Never your handle or review.</td><td>Automatically, by Firebase Crashlytics, usually the next time you open the app</td></tr>
+<tr><td><strong>Server logs</strong></td><td>Our server functions write one line per event with your account ID, ticket IDs and a request ID, never your handle, review, search text or time zone. Supabase Auth keeps a security log of sign-ins, session refreshes and account deletion with your account ID and IP address. Supabase’s own request logs also record your IP address and the device details your iPhone sends with each request, such as the iOS version.</td><td>Automatically, by our server and Supabase</td></tr>
+<tr><td><strong>Sign-in sessions</strong></td><td>The IP address of each sign-in, and the app and system version details your iPhone sends with it</td><td>Automatically, by Supabase Auth, when you sign in</td></tr>
+</tbody>
+</table></div>
+<p><strong>Email address.</strong> The first time you sign in, Apple asks whether to share your email address or hide it. If you hide it, Apple gives us a relay address that forwards our emails to you, and we never see your real address. Supabase Auth keeps the address with your account. The app never shows it, and we don’t send it to Google Analytics or use it for anything in section 4 other than account requests and notices.</p>
+<p><strong>Posters.</strong> Your iPhone loads film posters straight from TMDB, so TMDB receives your IP address and the device details your iPhone sends with each request, such as the app and system versions. We don’t receive them (section 6).</p>
+<p><strong>We do not collect</strong> your name, phone number, postal address, precise location, contacts, the photos in your library (we can only add the ticket image you choose), camera, microphone, payment information, the advertising identifier (IDFA), or the identifier for vendor (IDFV).</p>
+<p><strong>How these items connect.</strong> Your account ID connects everything on our server, and the app sets the same ID as the Google Analytics user ID, so usage statistics and the crash events Analytics records belong to your account too. Each ticket also carries your handle, which other people see. For these reasons the app’s privacy details on the App Store list this data as linked to you.</p>
+
+<h2 id="device">3. Information that stays on your iPhone</h2>
+<p>The app keeps these only on your iPhone:</p>
+<ul>
+<li><strong>Recent</strong>: up to 30 films you opened from Search. Tap <strong>Clear all</strong> to remove them; signing out removes them too.</li>
+<li><strong>Swipes on their way to our server</strong>: usually sent within a second. One that can’t be sent is dropped after 7 days or 10 tries.</li>
+<li>For your account: whether you have put the swipe guide away, how many times the Deck’s swipe hint has played and whether it has finished, and when you opened each of the last 7 days’ picks.</li>
+<li>For this iPhone: what the app last registered for notifications, how many tickets you have collected on it (so the app asks iOS once, after 10 collects, to show the App Store rating prompt), and the version you answered <strong>Not Now</strong> to in an update suggestion.</li>
+<li>Posters you have seen, in a cache of up to 200 MB that iOS may clear.</li>
+<li>Your sign-in session, in the iOS keychain.</li>
+</ul>
+<p>Signing out removes Recent and the notification registration. Deleting your account also resets the app’s Analytics ID and removes the swipes still waiting, the swipe guide answer, the swipe hint record and the record of picks opened for that account. The count of tickets collected on this iPhone and the <strong>Not Now</strong> answer stay, because they belong to the iPhone, not to an account.</p>
+<p>Everything above is removed when you delete the app. One exception: items in the iOS keychain (your sign-in session, and the installation record Firebase keeps) may remain after the app is deleted.</p>
+
+<h2 id="purpose">4. Why we use it and our legal basis</h2>
+<p>We process this information without asking for separate consent, on the legal bases below (PIPA Article 15(1)). Notifications also need your permission in iOS.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Purpose</th><th>Information</th><th>Legal basis</th></tr></thead>
+<tbody>
+<tr><td>Sign you in and run your account</td><td>Account, time zone, handle</td><td>Article 15(1)(4): necessary to perform our agreement with you (the <a href="/guffin/terms/">Terms</a>)</td></tr>
+<tr><td>Show tickets, the Deck, film pages and your Collection tab (collected tickets and your Watchlist), and never show you a ticket you already swiped</td><td>Tickets, handle, activity</td><td>Article 15(1)(4)</td></tr>
+<tr><td>Send the 7 PM picks and the first-collect notification when you have them on</td><td>Push tokens, time zone, notification switches, notification records</td><td>Article 15(1)(4), with your permission in iOS</td></tr>
+<tr><td>Hide reported tickets and blocked holders, review reports, and remove tickets as the Terms allow (sections 6 and 7)</td><td>Activity (reports, blocks), reports about tickets</td><td>Article 15(1)(4)</td></tr>
+<tr><td>See whether Guffin works: how often people come back for the picks, how they use them, whether notifications help</td><td>Usage records, activity, notification records and switch history</td><td>Article 15(1)(6): necessary for our legitimate interest, which clearly outweighs your rights, and only within a closely related and reasonable scope</td></tr>
+<tr><td>Improve the app</td><td>Usage statistics</td><td>Article 15(1)(6)</td></tr>
+<tr><td>Find and fix crashes and errors</td><td>Crash reports, server logs</td><td>Article 15(1)(6)</td></tr>
+<tr><td>Keep the service secure and stop abuse</td><td>Security logs, server logs, request counts (section 9)</td><td>Article 15(1)(6)</td></tr>
+<tr><td>Confirm that a request about your account comes from you, and send you important notices about your account, such as changes to the Terms or this policy, or a security problem that affects your account</td><td>Email address</td><td>Article 15(1)(4), and Article 15(1)(2) for notices a law requires (such as a notice of a data breach)</td></tr>
+<tr><td>Answer your questions and requests</td><td>Emails</td><td>Article 15(1)(4)</td></tr>
+<tr><td>Feature tickets on Guffin’s social media and in its marketing (<a href="/guffin/terms/#license">Terms, section 5.2</a>)</td><td>A ticket’s review word for word, clover rating, viewed date and film, with the handle shortened to its first two characters (for example, @fi•••)</td><td>Article 15(1)(4)</td></tr>
+</tbody>
+</table></div>
+<p>We send no marketing email. The only emails we send are the account notices above and replies to your emails. The only notifications are the two you control in Settings. We don’t use your information for any other purpose.</p>
+
+<h2 id="retention">5. How long we keep it and how we delete it</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Information</th><th>Retention</th></tr></thead>
+<tbody>
+<tr><td>Account, handle, tickets, activity, usage records, notification switch history, notification records, time zone</td><td>Until you delete your account (section 10), except the beta’s records in the next row. A ticket goes earlier if you or we delete it, and the swipes, collects and notification records about it go with it.</td></tr>
+<tr><td>Records from the beta, up to the pre-launch reset</td><td>Deleted just before launch: swipes, collects, usage records, notification switch history, notification records, the request counts behind the limits in section 9, the beta’s daily picks except the ones still in the Deck on launch day, and each ticket’s first-collect mark, so a ticket collected before the reset can notify its holder again the first time someone collects it after the reset. Every ticket’s hidden collect count also goes back to zero, the tickets you issued included. Accounts, handles, tickets, Watchlists, blocks, push tokens, reports and our decisions about them, and our record of operator actions stay. Usage statistics and crash reports already sent to Google keep the periods below.</td></tr>
+<tr><td>Email address from Sign in with Apple</td><td>Until you delete your account. It is deleted with your Supabase Auth sign-in record, right after the rest of your account (section 10).</td></tr>
+<tr><td>Push tokens</td><td>Until you sign out on that iPhone, Apple tells us the token is no longer valid, a 6th iPhone registers on your account (the oldest goes), or you delete your account</td></tr>
+<tr><td>A sign-in that never finished (Apple sign-in, but no account created)</td><td>The sign-in record is deleted once it is more than 7 days old (checked daily). Tapping Sign in with Apple again before then finishes the sign-up.</td></tr>
+<tr><td>Reports about a ticket, and our decisions</td><td>Until the holder deletes their account. They stay if the ticket is edited or deleted. If you report a ticket and later delete your account, the report stays without anything that identifies you.</td></tr>
+<tr><td>Posts that feature your ticket on Guffin’s social media</td><td>Until we take them down: within 7 days of your request, or when we learn that the ticket was deleted or reported. Deleting the ticket or your account doesn’t take a post down by itself (Terms, sections 5.2 and 11).</td></tr>
+<tr><td>Our record of operator actions</td><td>Kept permanently: which tickets were placed among the picks and what we decided about reported tickets, by ticket ID or ticket code. It holds no handle, review or account ID of yours.</td></tr>
+<tr><td>Usage statistics (Google Analytics)</td><td><strong>14 months</strong>. Aggregated reports without IDs may be kept longer. When you delete your account, we ask Google to delete your data (section 10); Google decides when that is complete.</td></tr>
+<tr><td>Exported analytics data (BigQuery)</td><td>Up to <strong>60 days</strong>. This copy can’t be deleted for one person, so it expires after 60 days.</td></tr>
+<tr><td>Crash reports (Crashlytics)</td><td><strong>90 days</strong></td></tr>
+<tr><td>Server logs and security logs (Supabase)</td><td>Up to <strong>7 days</strong></td></tr>
+<tr><td>Database backups (Supabase)</td><td>Each backup is kept up to <strong>7 days</strong>. Before each change to our database’s structure, and before any large deletion (such as the pre-launch reset), we also save a full copy on the operator’s computer and delete it after 7 days.</td></tr>
+<tr><td>Emails and our replies</td><td>Deleted within 90 days after your question or request is closed, including from the trash.</td></tr>
+<tr><td>Sign-in sessions</td><td>Until you sign out on that iPhone while it’s online, or until you delete your account</td></tr>
+<tr><td>Search text</td><td>Not stored. Up to 60 seconds in server memory.</td></tr>
+<tr><td>On your iPhone</td><td>As described in section 3</td></tr>
+</tbody>
+</table></div>
+<p>We delete information without delay when its retention period ends or when we handle your request, in a way that can’t be recovered. Google and Supabase delete their copies automatically at the end of their periods.</p>
+
+<h2 id="third">6. Other users, service providers and transfers abroad</h2>
+<p><strong>Other users</strong> see your tickets and handle as section 1 describes. Nothing else about you is shown to them. When we feature your ticket (section 4), anyone who sees the post on Instagram, TikTok or YouTube sees its review, clover rating, viewed date and film, and the first two characters of your handle. When someone collects your ticket, they are not named to you, and when you collect or report a ticket, you are not named to its holder.</p>
+<p>We do <strong>not</strong> give, sell or rent your information to third parties, except where a law requires it. We entrust processing to the companies below, all outside South Korea. Under PIPA Article 28-8(1)(3), this transfer is necessary to provide Guffin under our agreement with you. The app sends the information over encrypted connections, automatically, while you use it.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Company</th><th>Task</th><th>Information</th><th>Country</th></tr></thead>
+<tbody>
+<tr><td>Supabase Pte. Ltd. (<a href="https://supabase.com/privacy">policy</a>, <a href="mailto:privacy@supabase.com">privacy contact</a>)</td><td>Our database, sign-in, server functions, logs and backups</td><td>Everything on our server in section 2, including your email address</td><td>Singapore (the company); data stored in the United States (AWS, N. Virginia)</td></tr>
+<tr><td>Apple Inc. (<a href="https://www.apple.com/legal/privacy/">policy</a>, <a href="https://www.apple.com/legal/privacy/contact/">privacy contact</a>)</td><td>Sign in with Apple; push notifications (APNs)</td><td>Your Apple sign-in; push tokens and the notification text (the number of picks, or the film’s title); and, if you chose Hide My Email, the account notices we send to your relay address</td><td>United States</td></tr>
+<tr><td>Google LLC (<a href="https://policies.google.com/privacy">policy</a>, <a href="https://support.google.com/policies/troubleshooter/7575787">privacy contact</a>)</td><td>Google Analytics for Firebase, Firebase Crashlytics, BigQuery (exported analytics), Gmail (our support email and account notices)</td><td>Usage statistics, crash reports, emails (including the account notices we send to your email address)</td><td>United States and other countries where Google operates data centers; the location can’t be chosen</td></tr>
+<tr><td>TMDB, run by Xperi Inc. (<a href="https://www.themoviedb.org/privacy-policy">policy</a>, <a href="mailto:privacyrequest@xperi.com">privacy contact</a>)</td><td>Film information, posters and search</td><td>Search text, sent by our server without your account ID; your IP address and device details when your iPhone loads a poster</td><td>United States and other countries</td></tr>
+<tr><td>GitHub, Inc. (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">policy</a>, <a href="mailto:privacy@github.com">privacy contact</a>)</td><td>Hosting these web pages (GitHub Pages)</td><td>Your IP address when you open these pages, which GitHub logs for security</td><td>United States</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>Supabase and Google keep it for the periods in section 5; Apple, TMDB and GitHub keep what they receive under their own policies. How to refuse the transfer, and what happens if you do: section 7.</li>
+<li>Google may use some service data, such as IP addresses, and Google Analytics data for its own purposes, including keeping its services working and protecting against fraud and abuse, under the Google Privacy Policy. Gmail is a consumer service also governed by the Google Privacy Policy. We have data processing terms in place with Supabase (its Data Processing Addendum) and with Google (the Firebase Data Processing and Security Terms, and the Google Ads Data Processing Terms for Google Analytics).</li>
+<li>Apple handles Sign in with Apple and notifications under its own terms. When you delete your account, our server asks Apple to disconnect Guffin from your Apple Account (section 10).</li>
+<li>We review the terms and privacy commitments of Supabase, Apple and Google to confirm that they protect your information at least as well as this policy does. TMDB (poster requests) and GitHub (these web pages) handle what they receive under their own policies; TMDB’s policy allows it to use that information for marketing.</li>
+</ul>
+
+<h2 id="refuse">7. What you can refuse</h2>
+<ul>
+<li><strong>Notifications</strong> are optional. iOS asks first; after that, turn <strong>Daily picks at 7 PM</strong> and <strong>Activity on your tickets</strong> on or off in <strong>Settings</strong>. Without notifications everything else works; you just won’t hear about new picks or about the first time someone collects your ticket.</li>
+<li><strong>Saving a ticket image to Photos</strong> is optional. If you tap <strong>Save Image</strong> in the share sheet, iOS asks once with this reason: “Guffin saves the ticket image you choose to your photo library.” Guffin can add that image; it can’t see your photos.</li>
+<li><strong>A handle and tickets</strong> are optional. You can swipe, collect and keep a Watchlist without them.</li>
+<li><strong>An account</strong> is required. Guffin works only after Sign in with Apple; without it you can’t use the app.</li>
+<li><strong>Your email address</strong> can’t be skipped, but you can choose Hide My Email when you first sign in. We then get only an Apple relay address.</li>
+<li><strong>Automatic collection</strong> (usage records, usage statistics, crash reports, logs, posters loaded from TMDB) can’t be turned off in the app. The app uses no web cookies. To stop it, stop using the app and delete it; to remove what our server keeps, delete your account (section 10).</li>
+</ul>
+
+<h2 id="ads">8. Ads and tracking</h2>
+<p>Guffin shows no ads. The app doesn’t include Apple’s advertising identifier framework, doesn’t use the advertising identifier (IDFA), and never asks for tracking permission, because it doesn’t track you. In Google Analytics, ads personalization signals, registration with ad networks, the identifier for vendor (IDFV) and automatic screen reporting are turned off, and so are the optional data sharing settings. We don’t combine your information with other companies’ data for advertising or share it with data brokers. Because the app doesn’t collect your activity on other websites or apps, it doesn’t respond to “Do Not Track” signals. Google, our service provider, keeps a record of your use of Guffin over time with your account ID and app instance ID (sections 2 and 6); we don’t let it combine that record with your use of other services for ads.</p>
+
+<h2 id="security">9. Security</h2>
+<ul>
+<li>All connections from the app are encrypted (HTTPS).</li>
+<li>After you sign in, the app holds a sign-in token. Our server checks it on every request and trusts only the account ID inside.</li>
+<li>The database accepts no direct connections from the internet; during maintenance the operator’s own address is allowed for that time only. The app can read only your own data directly, and every change goes through our server functions, which check the rules.</li>
+<li>Secret keys are kept only on the server. We don’t keep Apple’s refresh token for your account; deleting your account asks Apple for a new one only to revoke it.</li>
+<li>Each account has request limits, for example 5 tickets per minute; our server counts your requests per minute to apply them.</li>
+<li>Our admin tools need a sign-in with a second factor, and every admin request is checked for the operator role. The operator also uses the Supabase dashboard, which needs the operator’s own sign-in with a second factor.</li>
+<li>Access to personal information is limited to the operator.</li>
+</ul>
+
+<h2 id="rights">10. Your rights and deleting your account</h2>
+<p>You can ask us, free of charge, to <strong>see</strong>, <strong>correct</strong>, <strong>delete</strong> or <strong>stop processing</strong> your information. A parent, guardian or authorized representative may ask for you; we may ask for proof of authority.</p>
+<h3>In the app</h3>
+<ul>
+<li>Edit or delete any ticket you issued: open it on the <strong>You</strong> tab, tap <strong>Ticket options</strong> (⋯), then <strong>Edit ticket</strong> or <strong>Delete ticket</strong>. A deleted ticket is also removed from every collection, and this can’t be undone.</li>
+<li>Change your handle in <strong>Settings</strong>; your tickets show the new one, and the old one is free for anyone at once. Once you have a handle, you can change it but not remove it.</li>
+<li>Remove tickets from your Collection tab (open the ticket, tap ⋯, then <strong>Remove from Collection</strong>), films from your Watchlist, and holders from <strong>Settings</strong> › <strong>Blocked holders</strong>.</li>
+<li>Turn notifications off (section 7).</li>
+<li>Delete your account, as below.</li>
+</ul>
+<h3>Deleting your account</h3>
+<p>Tap <strong>You</strong>, then <strong>Settings</strong>, then <strong>Delete account</strong>. The app asks you to confirm: tap <strong>Delete</strong>, then confirm with Apple (Face ID or your passcode). This can’t be undone.</p>
+<ul>
+<li><strong>Deleted at once</strong>, in one step: your account and, with it, your tickets, swipes, collects, Watchlist, blocks, push tokens, the picks that featured your tickets, usage records, notification switch history, notification records, reports about your tickets and our decisions about them. Your handle is free for anyone at once. Your tickets disappear from other people’s Collection tabs.</li>
+<li><strong>Deleted right after</strong>: your Supabase Auth sign-in record, with your email address, and two deletion requests to Google Analytics, one by your account ID and one by this iPhone’s app instance ID (which also covers what the app sent before you signed in). Other iPhones you used are covered only by the account ID request. If a step fails, our server tries again every 10 minutes; after 5 failures it alerts us to finish it by hand. Until each step succeeds, our queue holds your account ID and the app instance ID.</li>
+<li><strong>Kept without your name</strong>: reports you filed (the ticket and its copied text stay as a moderation record), and Watchlist entries other people added from your tickets (the link to your ticket is removed).</li>
+<li><strong>Kept for a limited time</strong>: security logs up to 7 days, database backups up to 7 days, exported analytics data up to 60 days, and Google Analytics data until Google completes the request.</li>
+<li><strong>On this iPhone</strong>: see section 3.</li>
+<li><strong>Apple</strong>: our server asks Apple to disconnect Sign in with Apple for Guffin. If Apple doesn’t confirm it, the app tells you once that Sign in with Apple is still connected. To disconnect it yourself, open iPhone Settings and tap your name, Sign-In &amp; Security, Sign in with Apple, Guffin, then Stop Using Apple Account.</li>
+</ul>
+<p>If deleting fails, the app says so and nothing is deleted.</p>
+<p>When we delete an account ourselves, the same data is deleted and Google Analytics is asked to delete it by account ID. We can’t disconnect Sign in with Apple for you; you can do it in iPhone Settings as described above.</p>
+<h3>By email</h3>
+<p>For anything else, email <a href="mailto:mangpoworks@gmail.com">mangpoworks@gmail.com</a>, or tap <strong>Contact us</strong> in <strong>Settings</strong> or in the Deck’s ⋯ menu. Include your @handle (if you have one) and a ticket code if your request is about a ticket. To delete your account, use the app as described above. To confirm the request comes from you, we compare it with the email address on your account. If you wrote from that address, we reply to it and act once you answer from it. If you chose Hide My Email, or you wrote from another address, we reply with a one-time code instead. Set it as your handle in Settings and tell us; we check it on our side. You can change your handle back afterwards if no one has taken it in the meantime.</p>
+<p><strong>Timing</strong>: requests to see your information within 10 days; correction, deletion and stopping without delay. If we can’t do all of what you ask, we will tell you why. You may object to our answer by replying, or contact the agencies in section 12.</p>
+<p><strong>Limits</strong>: Google Analytics deletes on our request, on Google’s schedule. Crash reports can’t be looked up by account; Google deletes them after 90 days. Exported analytics data can’t be deleted for one person and expires after 60 days. Other people’s screenshots of your tickets are outside our reach. Posts that already feature your ticket on Guffin’s social media stay until you ask us to take them down or we learn the ticket was deleted or reported (section 5).</p>
+
+<h2 id="children">11. Children</h2>
+<p>Guffin is for people 13 or older; the Terms make it a condition of signing up (Terms, section 2). We don’t knowingly collect information from children under 13. The App Store age rating describes content only. If we learn that an account belongs to a child under 13, we delete it without delay; a parent or guardian may also ask us to (section 10).</p>
+
+<h2 id="help">12. Where to get help</h2>
+<p>Privacy officer: the owner of Mangpo Works, <a href="mailto:mangpoworks@gmail.com">mangpoworks@gmail.com</a>. You may also contact these Korean agencies:</p>
+<ul>
+<li>Personal Information Infringement Report Center, KISA (privacy.kisa.or.kr / 118)</li>
+<li>Personal Information Dispute Mediation Committee (kopico.go.kr / 1833-6972)</li>
+<li>Supreme Prosecutors’ Office, Cyber Investigation Division (spo.go.kr / 1301)</li>
+<li>Korean National Police Agency, Cyber Investigation Bureau (ecrm.police.go.kr / 182)</li>
+</ul>
+
+<h2 id="regions">13. Notes for California</h2>
+<h3>California Online Privacy Protection Act (CalOPPA)</h3>
+<p>We collect: account ID, the Apple user identifier, your email address (or Apple’s relay address), your handle, your tickets, your activity in the app, your time zone setting, push tokens, device IDs (Analytics app instance ID, Firebase and Crashlytics installation IDs), approximate location from your IP address, the IP address and the app and system version details of your sign-in sessions, and usage and diagnostic data. Recipients: other users for tickets and handles (section 1), and our service providers (section 6). Review and correction: section 10. Changes: section 14. Do Not Track: section 8. Children under 13: section 11.</p>
+<p>We don’t sell your personal information or share it for cross-context behavioral advertising.</p>
+
+<h2 id="changes">14. Changes to this policy</h2>
+<p>When we change this policy, we post the updated policy and its new effective date on this page.</p>
 
 <footer><a href="/">&larr; Mangpo Works</a></footer>
 </body>
